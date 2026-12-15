@@ -48,6 +48,6 @@ price or decline risky loans before they're issued?
 ## Files
 - `ISA_591_Project_EDA.ipynb`: cleaning, transformations, feature engineering,
   class-balancing comparison
-- `ISA591_Modeling.ipynb`: grid search, model comparison, threshold tuning, champion
+- `ISA591_MODELING.ipynb`: grid search, model comparison, threshold tuning, champion
   model export
-- `ISA_591_Modeling_Report.pdf`: model results and champion selection
+- `ISA 591 Modeling Report.pdf`: model results and champion selection
